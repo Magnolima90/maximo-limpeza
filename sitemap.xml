@@ -2,7 +2,7 @@
 <!-- TODO: adicionar novas URLs aqui quando páginas por cidade (ex: /limpeza-caixa-dagua-caucaia) forem criadas -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://maximo-limpeza.vercel.app/</loc>
+    <loc>https://www.maximolimpeza.com.br/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
