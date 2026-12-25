@@ -2,6 +2,10 @@
 
 Site institucional de uma página para a Máximo Limpeza & Serviço, focado em conversão via WhatsApp.
 
+![Máximo Limpeza & Serviço](./og-image.jpg)
+
+🌐 Site oficial: https://www.maximolimpeza.com.br
+
 ## Como abrir no VS Code
 
 1. Extraia o arquivo `.zip` em uma pasta.
